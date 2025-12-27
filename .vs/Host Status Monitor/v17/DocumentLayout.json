@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FE6BE7F-2FCC-4847-8D1E-BF3F9FC4C57F}|Host 1\\Host 1.csproj|c:\\users\\administrator\\desktop\\2001230770_nguyenductai\\host status monitor\\host 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FE6BE7F-2FCC-4847-8D1E-BF3F9FC4C57F}|Host 1\\Host 1.csproj|solutionrelative:host 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46F503DE-6B39-4DEB-86FA-99CCBFC750E2}|Host 2\\Host 2.csproj|c:\\users\\administrator\\desktop\\2001230770_nguyenductai\\host status monitor\\host 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46F503DE-6B39-4DEB-86FA-99CCBFC750E2}|Host 2\\Host 2.csproj|solutionrelative:host 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B756343-77B2-4D44-9233-39EE4B55A4E0}|Host 3\\Host 3.csproj|c:\\users\\administrator\\desktop\\2001230770_nguyenductai\\host status monitor\\host 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B756343-77B2-4D44-9233-39EE4B55A4E0}|Host 3\\Host 3.csproj|solutionrelative:host 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{084F20F6-01F9-4693-BC88-67FC83712C29}|Host Status Monitor\\Host Status Monitor.csproj|c:\\users\\administrator\\desktop\\2001230770_nguyenductai\\host status monitor\\host status monitor\\host monitor app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{084F20F6-01F9-4693-BC88-67FC83712C29}|Host Status Monitor\\Host Status Monitor.csproj|solutionrelative:host status monitor\\host monitor app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{084F20F6-01F9-4693-BC88-67FC83712C29}|Host Status Monitor\\Host Status Monitor.csproj|c:\\users\\administrator\\desktop\\2001230770_nguyenductai\\host status monitor\\host status monitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{084F20F6-01F9-4693-BC88-67FC83712C29}|Host Status Monitor\\Host Status Monitor.csproj|solutionrelative:host status monitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{084F20F6-01F9-4693-BC88-67FC83712C29}|Host Status Monitor\\Host Status Monitor.csproj|c:\\users\\administrator\\desktop\\2001230770_nguyenductai\\host status monitor\\host status monitor\\host monitor app.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{084F20F6-01F9-4693-BC88-67FC83712C29}|Host Status Monitor\\Host Status Monitor.csproj|solutionrelative:host status monitor\\host monitor app.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{084F20F6-01F9-4693-BC88-67FC83712C29}|Host Status Monitor\\Host Status Monitor.csproj|C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\host status monitor\\host monitor app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{084F20F6-01F9-4693-BC88-67FC83712C29}|Host Status Monitor\\Host Status Monitor.csproj|solutionrelative:host status monitor\\host monitor app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host 3\\Program.cs",
+              "RelativeDocumentMoniker": "Host 3\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host 3\\Program.cs",
+              "RelativeToolTip": "Host 3\\Program.cs",
+              "ViewState": "AQIAAIEAAAAAAAAAAADwv6gAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:07:05.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host 2\\Program.cs",
+              "RelativeDocumentMoniker": "Host 2\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host 2\\Program.cs",
+              "RelativeToolTip": "Host 2\\Program.cs",
+              "ViewState": "AQIAAIEAAAAAAAAAAADwv6gAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:06:25.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host 1\\Program.cs",
+              "RelativeDocumentMoniker": "Host 1\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host 1\\Program.cs",
+              "RelativeToolTip": "Host 1\\Program.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAAAkwJ8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T07:05:07.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Host Monitor App.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host Status Monitor\\Host Monitor App.Designer.cs",
+              "RelativeDocumentMoniker": "Host Status Monitor\\Host Monitor App.Designer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host Status Monitor\\Host Monitor App.Designer.cs",
+              "RelativeToolTip": "Host Status Monitor\\Host Monitor App.Designer.cs",
+              "ViewState": "AQIAAJIAAAAAAAAAAAAkwLgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T05:47:09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Host Monitor App.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host Status Monitor\\Host Monitor App.cs",
+              "RelativeDocumentMoniker": "Host Status Monitor\\Host Monitor App.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host Status Monitor\\Host Monitor App.cs",
+              "RelativeToolTip": "Host Status Monitor\\Host Monitor App.cs",
+              "ViewState": "AQIAAK4AAAAAAAAAAAAAwB0BAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T05:47:06.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Host Monitor App.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host Status Monitor\\Host Monitor App.cs",
+              "RelativeDocumentMoniker": "Host Status Monitor\\Host Monitor App.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host Status Monitor\\Host Monitor App.cs [Design]",
+              "RelativeToolTip": "Host Status Monitor\\Host Monitor App.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T05:45:58.82Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host Status Monitor\\Program.cs",
+              "RelativeDocumentMoniker": "Host Status Monitor\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\2001230770_NguyenDucTai\\Host Status Monitor\\Host Status Monitor\\Program.cs",
+              "RelativeToolTip": "Host Status Monitor\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T05:47:10.418Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

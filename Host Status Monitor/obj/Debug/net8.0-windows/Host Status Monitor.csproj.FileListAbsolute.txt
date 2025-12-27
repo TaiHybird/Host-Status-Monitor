@@ -1,0 +1,32 @@
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.exe
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.deps.json
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.runtimeconfig.json
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.dll
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.pdb
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.csproj.GenerateResource.cache
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.GeneratedMSBuildEditorConfig.editorconfig
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.AssemblyInfoInputs.cache
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.AssemblyInfo.cs
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.csproj.CoreCompileInputs.cache
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.dll
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\refint\Host Status Monitor.dll
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.pdb
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.genruntimeconfig.cache
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\ref\Host Status Monitor.dll
+E:\LuuDuLieuSinhVien\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\HostMonitor.HostMonitorForm.resources
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.exe
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.deps.json
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.runtimeconfig.json
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.dll
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\bin\Debug\net8.0-windows\Host Status Monitor.pdb
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\HostMonitor.HostMonitorForm.resources
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.dll
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\refint\Host Status Monitor.dll
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.pdb
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\Host Status Monitor.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host Status Monitor\obj\Debug\net8.0-windows\ref\Host Status Monitor.dll

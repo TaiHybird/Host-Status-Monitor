@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\bin\Debug\net8.0\Host 3.exe
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\bin\Debug\net8.0\Host 3.deps.json
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\bin\Debug\net8.0\Host 3.runtimeconfig.json
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\bin\Debug\net8.0\Host 3.dll
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\bin\Debug\net8.0\Host 3.pdb
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\Host 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\Host 3.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\Host 3.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\Host 3.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\Host 3.dll
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\refint\Host 3.dll
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\Host 3.pdb
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\Host 3.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\2001230770_NguyenDucTai\Host Status Monitor\Host 3\obj\Debug\net8.0\ref\Host 3.dll
